@@ -25,9 +25,7 @@
         "compile": "yarn browserify src/public/woff2-parser/index.js -o src/public/woff2-parser/index.min.js",
         "build": "node scripts/build",
         "dev": "node scripts/dev",
-        "local": "node scripts/local",
-        "deploy": "yarn build && yarn netlify deploy --prod",
-        "deploy:dev": "yarn build && yarn netlify deploy"
+        "local": "node scripts/local"
     },
     "devDependencies": {
         "@babel/core": "^7.15.5",
